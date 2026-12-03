@@ -171,6 +171,7 @@ target_sources(OPS_Material
       Steel01.cpp
       Steel01Thermal.cpp
       Steel02.cpp
+      HingeBrace2Material.cpp
       Steel02Fatigue.cpp
       Steel02Thermal.cpp
       Steel03.cpp
@@ -301,6 +302,7 @@ target_sources(OPS_Material
       Steel01.h
       Steel01Thermal.h
       Steel02.h
+      HingeBrace2Material.h
       Steel02Fatigue.h
       Steel02Thermal.h
       Steel03.h
