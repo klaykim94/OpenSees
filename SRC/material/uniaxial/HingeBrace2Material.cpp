@@ -3,6 +3,9 @@
 #include <elementAPI.h>
 #include <OPS_Globals.h>
 #include <cmath>
+#ifndef M_PI
+#define M_PI 3.14159265358979323846
+#endif
 void *OPS_HingeBrace2Material()
 {
   if (OPS_GetNumRemainingInputArgs() != 14) { opserr << "WARNING HingeBrace2 tag E A I Z Fy LH Py kL e0overL mf gamma s2 a1\n"; return 0; }
